@@ -1,0 +1,401 @@
+{
+  "seed": 41,
+  "mode": "ALGORITHMIC_ONLY",
+  "results": [
+    {
+      "orders": 1000,
+      "completed": 330,
+      "reassignments": 529,
+      "sla": 7,
+      "stockout": 199,
+      "reviewed": 1000,
+      "override": 702,
+      "unfulfilled": 670,
+      "blocked": 471,
+      "auto": 529,
+      "api_errors": 0,
+      "model_cases": 0,
+      "cost": 7168.349999999999,
+      "critical": 0,
+      "sla_rate": 0.021212121212121213,
+      "stockout_rate": 0.3761814744801512,
+      "override_rate": 0.702,
+      "unfulfilled_rate": 0.67,
+      "late_or_unfulfilled_rate": 0.677,
+      "seconds": 0.012,
+      "strategy": "priority",
+      "mean_extra_cost_pct": 13.550756143667297
+    },
+    {
+      "orders": 1000,
+      "completed": 441,
+      "reassignments": 616,
+      "sla": 2,
+      "stockout": 175,
+      "reviewed": 1000,
+      "override": 384,
+      "unfulfilled": 559,
+      "blocked": 384,
+      "auto": 616,
+      "api_errors": 0,
+      "model_cases": 0,
+      "cost": 6812.440000000006,
+      "critical": 0,
+      "sla_rate": 0.0045351473922902496,
+      "stockout_rate": 0.2840909090909091,
+      "override_rate": 0.384,
+      "unfulfilled_rate": 0.559,
+      "late_or_unfulfilled_rate": 0.561,
+      "seconds": 0.016,
+      "strategy": "weighted",
+      "mean_extra_cost_pct": 11.059155844155853
+    },
+    {
+      "orders": 1000,
+      "completed": 475,
+      "reassignments": 671,
+      "sla": 2,
+      "stockout": 196,
+      "reviewed": 1000,
+      "override": 329,
+      "unfulfilled": 525,
+      "blocked": 329,
+      "auto": 671,
+      "api_errors": 0,
+      "model_cases": 0,
+      "cost": 7600.440000000007,
+      "critical": 0,
+      "sla_rate": 0.004210526315789474,
+      "stockout_rate": 0.29210134128166915,
+      "override_rate": 0.329,
+      "unfulfilled_rate": 0.525,
+      "late_or_unfulfilled_rate": 0.527,
+      "seconds": 0.017,
+      "strategy": "adaptive",
+      "mean_extra_cost_pct": 11.327034277198221
+    }
+  ],
+  "traces": [
+    {
+      "strategy": "priority",
+      "order": "SIM-00000",
+      "scenario": "routine",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00001",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00002",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00003",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00004",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00005",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00006",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00007",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00008",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00009",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00010",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00011",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00012",
+      "scenario": "routine",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00013",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00014",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00015",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00016",
+      "scenario": "routine",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00017",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00018",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00019",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00020",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00021",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00022",
+      "scenario": "routine",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00023",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00024",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00025",
+      "scenario": "routine",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00026",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00027",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00028",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00029",
+      "scenario": "routine",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00030",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00031",
+      "scenario": "demand_surge",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00032",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00033",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00034",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00035",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00036",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00037",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00038",
+      "scenario": "carrier_disruption",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": false,
+      "api_error": false
+    },
+    {
+      "strategy": "priority",
+      "order": "SIM-00039",
+      "scenario": "combined",
+      "choice": "REASSIGN:LDC-NY-02",
+      "approved": true,
+      "api_error": false
+    }
+  ],
+  "method": "Paired independent shortage scenarios, shadow reviewer, no fallback on rejected selection, common order/DC outcome random draws. Kill switch not active in comparative replay; tested separately. No real deliveries or overrides. API errors counted and comparisons with missing model outputs not valid for AI effectiveness."
+}

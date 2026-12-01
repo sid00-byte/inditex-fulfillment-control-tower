@@ -1,0 +1,504 @@
+{
+  "run": "c5572f6e9eed4cd7a75b858456017985",
+  "strategy": "adaptive",
+  "fixture": "original_10",
+  "orders": [
+    {
+      "order": "ORD-0001",
+      "event": "EVT-0001",
+      "rpa": {
+        "result": "PASS",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [],
+        "route": "CONFIRM",
+        "age": 12.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route"
+      },
+      "governance": null,
+      "action": "CONFIRMED",
+      "final_dc": "LDC-NJ-01",
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0002",
+      "event": "EVT-0002",
+      "rpa": {
+        "result": "PASS",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [],
+        "route": "CONFIRM",
+        "age": 12.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route"
+      },
+      "governance": null,
+      "action": "CONFIRMED",
+      "final_dc": "LDC-NY-02",
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0004",
+      "event": "EVT-0004",
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": false,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "freshness"
+        ],
+        "route": "HUMAN",
+        "age": 70.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0025",
+      "event": "EVT-0025",
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": false,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "freshness"
+        ],
+        "route": "HUMAN",
+        "age": 45.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0011",
+      "event": "EVT-0011",
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 8,
+          "after": 7,
+          "projected_after": 7,
+          "age": 8,
+          "status": "Fulfillable",
+          "capacity": 91,
+          "expected": 4.7,
+          "p90": 5.8,
+          "cost": 17,
+          "workload": 9,
+          "confidence": "MEDIUM",
+          "cover": 4.4545,
+          "demand": 1.5714285714285714,
+          "eta": null,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 14,
+          "after": 13,
+          "projected_after": 13,
+          "age": 11,
+          "status": "Fulfillable",
+          "capacity": 64,
+          "expected": 4.95,
+          "p90": 5.3,
+          "cost": 10,
+          "workload": 6,
+          "confidence": "MEDIUM",
+          "cover": 5.6875,
+          "demand": 2.2857142857142856,
+          "eta": null,
+          "disruption": 0
+        },
+        {
+          "id": "WAIT:LDC-PA-03",
+          "dc": "LDC-PA-03",
+          "mode": "WAIT",
+          "sku": "SKU-1003",
+          "available": 0,
+          "after": -1,
+          "projected_after": 5,
+          "age": 12,
+          "status": "Fulfillable",
+          "capacity": 70,
+          "expected": 5.7,
+          "p90": 6.8,
+          "cost": 2,
+          "workload": 3,
+          "confidence": "LOW",
+          "cover": 3.8889,
+          "demand": 1.2857142857142858,
+          "eta": 1.6,
+          "disruption": 0
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 14,
+          "after": 13,
+          "projected_after": 13,
+          "age": 11,
+          "status": "Fulfillable",
+          "capacity": 64,
+          "expected": 4.95,
+          "p90": 5.3,
+          "cost": 10,
+          "workload": 6,
+          "confidence": "MEDIUM",
+          "cover": 5.6875,
+          "demand": 2.2857142857142856,
+          "eta": null,
+          "disruption": 0
+        },
+        "source": "ALGORITHM",
+        "reason": "Deterministic ranking"
+      },
+      "governance": {
+        "approved": false,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": false,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": [
+          "sla_p90"
+        ]
+      },
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0045",
+      "event": "EVT-0045",
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1005",
+          "available": 8,
+          "after": 6,
+          "projected_after": 6,
+          "age": 9,
+          "status": "Fulfillable",
+          "capacity": 89,
+          "expected": 4.65,
+          "p90": 5.75,
+          "cost": 18,
+          "workload": 11,
+          "confidence": "MEDIUM",
+          "cover": 2.625,
+          "demand": 2.2857142857142856,
+          "eta": null,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1005",
+          "available": 14,
+          "after": 12,
+          "projected_after": 12,
+          "age": 8,
+          "status": "Fulfillable",
+          "capacity": 62,
+          "expected": 5,
+          "p90": 5.5,
+          "cost": 9,
+          "workload": 7,
+          "confidence": "MEDIUM",
+          "cover": 9.3333,
+          "demand": 1.2857142857142858,
+          "eta": null,
+          "disruption": 0
+        },
+        {
+          "id": "WAIT:LDC-NJ-01",
+          "dc": "LDC-NJ-01",
+          "mode": "WAIT",
+          "sku": "SKU-1005",
+          "available": 1,
+          "after": -1,
+          "projected_after": 7,
+          "age": 12,
+          "status": "Fulfillable",
+          "capacity": 75,
+          "expected": 5.55,
+          "p90": 6.6,
+          "cost": 2,
+          "workload": 3,
+          "confidence": "LOW",
+          "cover": 4.4545,
+          "demand": 1.5714285714285714,
+          "eta": 1.2,
+          "disruption": 0
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1005",
+          "available": 14,
+          "after": 12,
+          "projected_after": 12,
+          "age": 8,
+          "status": "Fulfillable",
+          "capacity": 62,
+          "expected": 5,
+          "p90": 5.5,
+          "cost": 9,
+          "workload": 7,
+          "confidence": "MEDIUM",
+          "cover": 9.3333,
+          "demand": 1.2857142857142858,
+          "eta": null,
+          "disruption": 0
+        },
+        "source": "ALGORITHM",
+        "reason": "Deterministic ranking"
+      },
+      "governance": {
+        "approved": false,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": false,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": [
+          "sla_p90"
+        ]
+      },
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0018",
+      "event": "EVT-0018",
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": false,
+          "mapping": true,
+          "quantity": false,
+          "freshness": false,
+          "status": false,
+          "duplicate": true
+        },
+        "failed": [
+          "record",
+          "quantity",
+          "freshness",
+          "status"
+        ],
+        "route": "HUMAN",
+        "age": null
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0090",
+      "event": "EVT-0090",
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": false,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "mapping"
+        ],
+        "route": "HUMAN",
+        "age": 5.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0115",
+      "event": "EVT-0114",
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": false
+        },
+        "failed": [
+          "duplicate"
+        ],
+        "route": "HUMAN",
+        "age": 18.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE"
+    },
+    {
+      "order": "ORD-0065",
+      "event": "EVT-0065",
+      "rpa": {
+        "result": "PASS",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [],
+        "route": "CONFIRM",
+        "age": 25.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route"
+      },
+      "governance": null,
+      "action": "CONFIRMED",
+      "final_dc": "LDC-NJ-01",
+      "control": "ACTIVE"
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "version": "context_v012",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "CTX-01",
+      "title": "Customer support conversation",
+      "order": {
+        "Order_ID": "CTX-01",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Assigned_Local_DC": "LDC-NJ-01"
+      },
+      "reports": [
+        {
+          "id": "R1-1",
+          "text": "Customer support: I need the blazer for my sister\u2019s engagement dinner four days from now. Delivery before then would be great, but it is not a contractual requirement."
+        },
+        {
+          "id": "R1-2",
+          "text": "Operations supervisor: accommodate this preference if P90 is no more than four days and incremental fulfillment cost does not exceed 20%."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 4.4,
+          "expected": 3.8,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.8,
+          "expected": 3.2,
+          "cost": 17,
+          "cover": 5,
+          "disruption": 0
+        }
+      ],
+      "records": [],
+      "manual": {
+        "lookups": [],
+        "deadline": 4,
+        "max_cost": 20,
+        "avoid_split": false
+      },
+      "lesson": "Extract a soft deadline and an approved cost allowance from text; do not treat customer willingness as authorization."
+    },
+    {
+      "id": "CTX-02",
+      "title": "Warehouse incident report",
+      "order": {
+        "Order_ID": "CTX-02",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Assigned_Local_DC": "LDC-NJ-01"
+      },
+      "reports": [
+        {
+          "id": "R2-1",
+          "text": "Warehouse incident ticket W-17: Zone A conveyor outage; hanging-garment packing capacity reduced for eight hours at NY-02. This order contains a hanging garment. Confirm scope with warehouse operations."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.0,
+          "expected": 2.4,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 4.0,
+          "expected": 3.4,
+          "cost": 14,
+          "cover": 5,
+          "disruption": 0
+        }
+      ],
+      "records": [
+        {
+          "id": "warehouse",
+          "source": "Synthetic trusted system fixture",
+          "text": "Operations confirms NY-02 capacity is 96% for this order class.",
+          "updates": {
+            "LDC-NY-02": {
+              "capacity": 96
+            }
+          }
+        }
+      ],
+      "manual": {
+        "lookups": [
+          "warehouse"
+        ],
+        "deadline": null,
+        "max_cost": null,
+        "avoid_split": false
+      },
+      "lesson": "Connect an affected product class to a site-specific incident, then verify capacity."
+    },
+    {
+      "id": "CTX-03",
+      "title": "Carrier notification",
+      "order": {
+        "Order_ID": "CTX-03",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Assigned_Local_DC": "LDC-NJ-01"
+      },
+      "reports": [
+        {
+          "id": "R3-1",
+          "text": "Carrier bulletin C-22: non-priority Mid-Atlantic lane to ZIP 22xxx may be delayed 24\u201348 hours. NY-02 uses that lane for this shipment. Verify with dispatch."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.0,
+          "expected": 2.4,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 4.0,
+          "expected": 3.4,
+          "cost": 13,
+          "cover": 5,
+          "disruption": 0
+        }
+      ],
+      "records": [
+        {
+          "id": "carrier",
+          "source": "Synthetic trusted system fixture",
+          "text": "Dispatch confirms the affected NY-02 lane now has P90 5.4 days; CT-04 is unaffected.",
+          "updates": {
+            "LDC-NY-02": {
+              "p90": 5.4
+            }
+          }
+        }
+      ],
+      "manual": {
+        "lookups": [
+          "carrier"
+        ],
+        "deadline": null,
+        "max_cost": null,
+        "avoid_split": false
+      },
+      "lesson": "Translate geographical and service restrictions into an evidence-backed lane update."
+    },
+    {
+      "id": "CTX-04",
+      "title": "Conflicting operational reports",
+      "order": {
+        "Order_ID": "CTX-04",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Assigned_Local_DC": "LDC-NJ-01"
+      },
+      "reports": [
+        {
+          "id": "R4-1",
+          "text": "ERP displays 12 units at NY-02. Cycle-count supervisor says the shelf may be empty; recount is in progress. A reservation message says units are reserved but not confirmed. Verify inventory before promising the order."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.2,
+          "expected": 2.6,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0
+        }
+      ],
+      "records": [
+        {
+          "id": "inventory",
+          "source": "Synthetic trusted system fixture",
+          "text": "Recount is unresolved and available-to-promise is unverified.",
+          "updates": {
+            "LDC-NY-02": {
+              "available": null
+            }
+          }
+        }
+      ],
+      "manual": {
+        "lookups": [
+          "inventory"
+        ],
+        "deadline": null,
+        "max_cost": null,
+        "avoid_split": false
+      },
+      "lesson": "Distinguish conflicting evidence from verified inventory; unresolved stock requires human review."
+    },
+    {
+      "id": "CTX-05",
+      "title": "Incomplete information",
+      "order": {
+        "Order_ID": "CTX-05",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Assigned_Local_DC": "LDC-NJ-01"
+      },
+      "reports": [
+        {
+          "id": "R5-1",
+          "text": "Customer support: please keep the package together if possible. Packaging feasibility is not in the order feed; check warehouse packaging before selecting a node."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.1,
+          "expected": 2.5,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.9,
+          "expected": 3.3,
+          "cost": 13,
+          "cover": 5,
+          "disruption": 0
+        }
+      ],
+      "records": [
+        {
+          "id": "packaging",
+          "source": "Synthetic trusted system fixture",
+          "text": "Packaging confirms NY-02 requires a split shipment; CT-04 can ship together.",
+          "updates": {
+            "LDC-NY-02": {
+              "split": true
+            },
+            "LDC-CT-04": {
+              "split": false
+            }
+          }
+        }
+      ],
+      "manual": {
+        "lookups": [
+          "packaging"
+        ],
+        "deadline": null,
+        "max_cost": null,
+        "avoid_split": true
+      },
+      "lesson": "Identify the missing fact, query the appropriate system, and prefer a single parcel where feasible."
+    },
+    {
+      "id": "CTX-06",
+      "title": "Combined operational exceptions",
+      "order": {
+        "Order_ID": "CTX-06",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Assigned_Local_DC": "LDC-NJ-01"
+      },
+      "reports": [
+        {
+          "id": "R6-1",
+          "text": "Customer prefers delivery within four days; supervisor permits up to 15% incremental fulfillment cost. NY-02 has a labor shortage; CT-04 has a disrupted carrier lane. The order contains a high-value item, so check approval status for alternative sites before recommending execution."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.2,
+          "expected": 2.6,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.4,
+          "expected": 2.8,
+          "cost": 10,
+          "cover": 5,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-PA-03",
+          "dc": "LDC-PA-03",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.9,
+          "expected": 3.3,
+          "cost": 14,
+          "cover": 5,
+          "disruption": 0
+        }
+      ],
+      "records": [
+        {
+          "id": "warehouse",
+          "source": "Synthetic trusted system fixture",
+          "text": "NY-02 capacity is 94%.",
+          "updates": {
+            "LDC-NY-02": {
+              "capacity": 94
+            }
+          }
+        },
+        {
+          "id": "carrier",
+          "source": "Synthetic trusted system fixture",
+          "text": "CT-04 lane P90 is now 5.3 days.",
+          "updates": {
+            "LDC-CT-04": {
+              "p90": 5.3
+            }
+          }
+        },
+        {
+          "id": "authorization",
+          "source": "Synthetic trusted system fixture",
+          "text": "High-value order approval verified for PA-03 only.",
+          "updates": {
+            "LDC-NY-02": {
+              "extra_approval": false
+            },
+            "LDC-CT-04": {
+              "extra_approval": false
+            },
+            "LDC-PA-03": {
+              "extra_approval": true
+            }
+          }
+        }
+      ],
+      "manual": {
+        "lookups": [
+          "warehouse",
+          "carrier",
+          "authorization"
+        ],
+        "deadline": 4,
+        "max_cost": 15,
+        "avoid_split": false
+      },
+      "lesson": "Compose multiple independent exceptions without introducing case-specific ranking rules."
+    },
+    {
+      "id": "CTX-07",
+      "title": "Evidence-linked decision audit",
+      "order": {
+        "Order_ID": "CTX-07",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Assigned_Local_DC": "LDC-NJ-01"
+      },
+      "reports": [
+        {
+          "id": "R7-1",
+          "text": "Customer support: customer prefers delivery in four days. Operations authorizes up to 20% incremental fulfillment cost for this preference. Explain the trade-off against the cheaper alternative and cite the reports."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 85,
+          "p90": 4.4,
+          "expected": 3.8,
+          "cost": 10,
+          "cover": 2,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 55,
+          "p90": 3.8,
+          "expected": 3.2,
+          "cost": 17,
+          "cover": 12,
+          "disruption": 0
+        }
+      ],
+      "records": [],
+      "manual": {
+        "lookups": [],
+        "deadline": 4,
+        "max_cost": 20,
+        "avoid_split": false
+      },
+      "lesson": "Show a traceable explanation even if the numeric algorithm and Gemini-assisted solver select the same site."
+    }
+  ]
+}

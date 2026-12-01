@@ -1,0 +1,5 @@
+v0.3 verification
+30 pytest tests passed (0.67s)
+JavaScript syntax check: passed
+Browser navigation: blocked by administrator policy; UI browser verification pending
+No live API calls made; no charges incurred.

@@ -1,0 +1,31 @@
+{
+  "original_files_retained": 89,
+  "original_data_files_byte_identical": 11,
+  "modified_original_files": [
+    "docs/PROGRESS.md",
+    "docs/METHODOLOGY.md",
+    "docs/GOVERNANCE.md",
+    "static/app.js",
+    "static/index.html",
+    "README.md",
+    ".env.example",
+    "reset_db.py",
+    "tests/check_ui.js",
+    "app/main.py",
+    "app/store.py",
+    "app/context_challenge.py",
+    "app/agent.py"
+  ],
+  "added_files": [
+    "app/safety.py",
+    "tests/test_v018_safety.py",
+    "docs/V018_GOVERNANCE_AND_REFLECTION.md",
+    "evidence/v018-browser-status.txt",
+    "evidence/v018-governance-run.json",
+    "evidence/v018-test-results.txt",
+    "evidence/v018-ui-checks.txt"
+  ],
+  "tests": "112 passed",
+  "browser": "blocked by environment administrator",
+  "live_gemini": "not run"
+}

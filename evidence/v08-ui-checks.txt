@@ -1,0 +1,5 @@
+UI checks passed: real flow counts, active stage, both methods, order evidence and escaped text.
+Single page: no navigation or technical tools.
+Stage filtering and algorithm-only diagram verified.
+Latest-run columns and simulated metrics rendering verified.
+Safety test controls and batch selection present.

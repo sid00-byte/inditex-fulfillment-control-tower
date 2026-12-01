@@ -1,0 +1,5 @@
+Chromium end-to-end check not completed: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/
+Call log:
+  - navigating to "http://127.0.0.1:8765/", waiting until "load"
+
+Node UI fixtures and API stream checks passed; verify locally.

@@ -1,0 +1,1 @@
+Browser smoke test attempted with Chromium; localhost navigation denied (ERR_BLOCKED_BY_ADMINISTRATOR). No browser-level pass claimed.

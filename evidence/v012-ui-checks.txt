@@ -1,0 +1,10 @@
+UI checks passed: real flow counts, active stage, both methods, order evidence and escaped text.
+Single page: no navigation or technical tools.
+Stage filtering and algorithm-only diagram verified.
+Latest-run columns and simulated metrics rendering verified.
+Safety controls retained; fixed ten orders.
+Reset button, confirmation endpoint, and cached result clearing present.
+Improvement only for complete, matching, active, error-free runs.
+Order comparison: contextual advantage, explicit cost tradeoff, equal and worse decisions, abstention, RPA bypass, pending, mismatched evidence and API failures.
+app.js syntax passed
+context.js syntax passed

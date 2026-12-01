@@ -1,0 +1,1 @@
+Chromium attempted against local uvicorn. Browser navigation blocked by environment administrator (net::ERR_BLOCKED_BY_ADMINISTRATOR); full browser verification pending. Model calls were mocked in automated tests. No real API calls.

@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: inditex
+      POSTGRES_USER: inditex
+      POSTGRES_PASSWORD: local-sandbox-only
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U inditex"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  web:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://inditex:local-sandbox-only@db:5432/inditex
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+      GEMINI_FREE_TIER_CONFIRMED: ${GEMINI_FREE_TIER_CONFIRMED:-no}
+      GEMINI_SEARCH_FREE_CONFIRMED: ${GEMINI_SEARCH_FREE_CONFIRMED:-no}
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:

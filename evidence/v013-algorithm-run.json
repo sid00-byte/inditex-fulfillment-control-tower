@@ -1,0 +1,2434 @@
+{
+  "run": "b2a59cb4eede493697eac435a4dd9eec",
+  "strategy": "adaptive",
+  "fixture": "demo_17_v013",
+  "orders": [
+    {
+      "order": "ORD-0001",
+      "event": "EVT-0001",
+      "input": {
+        "Order_ID": "ORD-0001",
+        "Event_ID": "EVT-0001",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1001",
+        "Order_Qty": 1,
+        "Local_Qty": 2,
+        "Validation_Time": "2026-10-01 09:25:00",
+        "Local_Last_Update": "2026-10-01 09:13:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "PASS",
+        "Expected_Exception_Type": null,
+        "Test_Ready": "Y"
+      },
+      "rpa": {
+        "result": "PASS",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [],
+        "route": "CONFIRM",
+        "age": 12.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route",
+        "fixture": "demo_17_v013"
+      },
+      "governance": null,
+      "action": "CONFIRMED",
+      "final_dc": "LDC-NJ-01",
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "ORD-0002",
+      "event": "EVT-0002",
+      "input": {
+        "Order_ID": "ORD-0002",
+        "Event_ID": "EVT-0002",
+        "Assigned_Local_DC": "LDC-NY-02",
+        "SKU": "SKU-1002",
+        "Order_Qty": 1,
+        "Local_Qty": 2,
+        "Validation_Time": "2026-10-01 09:40:00",
+        "Local_Last_Update": "2026-10-01 09:28:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "PASS",
+        "Expected_Exception_Type": null,
+        "Test_Ready": "Y"
+      },
+      "rpa": {
+        "result": "PASS",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [],
+        "route": "CONFIRM",
+        "age": 12.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route",
+        "fixture": "demo_17_v013"
+      },
+      "governance": null,
+      "action": "CONFIRMED",
+      "final_dc": "LDC-NY-02",
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "ORD-0004",
+      "event": "EVT-0004",
+      "input": {
+        "Order_ID": "ORD-0004",
+        "Event_ID": "EVT-0004",
+        "Assigned_Local_DC": "LDC-CT-04",
+        "SKU": "SKU-1004",
+        "Order_Qty": 1,
+        "Local_Qty": 3,
+        "Validation_Time": "2026-10-01 10:10:00",
+        "Local_Last_Update": "2026-10-01 09:00:00",
+        "Freshness_Minutes": 70,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Stale local inventory record",
+        "Test_Ready": "Y"
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": false,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "freshness"
+        ],
+        "route": "HUMAN",
+        "age": 70.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route",
+        "fixture": "demo_17_v013"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "ORD-0025",
+      "event": "EVT-0025",
+      "input": {
+        "Order_ID": "ORD-0025",
+        "Event_ID": "EVT-0025",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1001",
+        "Order_Qty": 2,
+        "Local_Qty": 4,
+        "Validation_Time": "2026-10-01 14:25:00",
+        "Local_Last_Update": "2026-10-01 13:40:00",
+        "Freshness_Minutes": 45,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Stale local inventory record",
+        "Test_Ready": "Y"
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": false,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "freshness"
+        ],
+        "route": "HUMAN",
+        "age": 45.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route",
+        "fixture": "demo_17_v013"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "ORD-0011",
+      "event": "EVT-0011",
+      "input": {
+        "Order_ID": "ORD-0011",
+        "Event_ID": "EVT-0011",
+        "Assigned_Local_DC": "LDC-PA-03",
+        "SKU": "SKU-1003",
+        "Order_Qty": 1,
+        "Local_Qty": 0,
+        "Validation_Time": "2026-10-01 11:55:00",
+        "Local_Last_Update": "2026-10-01 11:43:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "Customer support: customer has a photo event in four days and strongly prefers delivery by then. This is a soft preference, not a contractual SLA.",
+          "Operations supervisor: for this demo case, favor a P90 of four days or less if incremental cost is at most 20% and all ordinary governance criteria are met. No exception to hard policy is permitted.",
+          "PA inbound expected in about 1.6 days; ETA is low-confidence."
+        ],
+        "Demo_Soft_Target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        }
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 8,
+          "after": 7,
+          "projected_after": 7,
+          "age": 8,
+          "status": "Fulfillable",
+          "capacity": 78,
+          "expected": 3.2,
+          "p90": 3.8,
+          "cost": 17,
+          "workload": 9,
+          "confidence": "MEDIUM",
+          "cover": 4.4545,
+          "demand": 1.5714285714285714,
+          "eta": null,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 14,
+          "after": 13,
+          "projected_after": 13,
+          "age": 11,
+          "status": "Fulfillable",
+          "capacity": 64,
+          "expected": 3.5,
+          "p90": 4.4,
+          "cost": 10,
+          "workload": 6,
+          "confidence": "MEDIUM",
+          "cover": 5.6875,
+          "demand": 2.2857142857142856,
+          "eta": null,
+          "disruption": 0
+        },
+        {
+          "id": "WAIT:LDC-PA-03",
+          "dc": "LDC-PA-03",
+          "mode": "WAIT",
+          "sku": "SKU-1003",
+          "available": 0,
+          "after": -1,
+          "projected_after": 5,
+          "age": 12,
+          "status": "Fulfillable",
+          "capacity": 70,
+          "expected": 5.7,
+          "p90": 6.8,
+          "cost": 2,
+          "workload": 3,
+          "confidence": "LOW",
+          "cover": 3.8889,
+          "demand": 1.2857142857142858,
+          "eta": 1.6,
+          "disruption": 0
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 14,
+          "after": 13,
+          "projected_after": 13,
+          "age": 11,
+          "status": "Fulfillable",
+          "capacity": 64,
+          "expected": 3.5,
+          "p90": 4.4,
+          "cost": 10,
+          "workload": 6,
+          "confidence": "MEDIUM",
+          "cover": 5.6875,
+          "demand": 2.2857142857142856,
+          "eta": null,
+          "disruption": 0
+        },
+        "source": "ALGORITHM",
+        "reason": "Deterministic ranking",
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": true,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": true,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": []
+      },
+      "action": "REASSIGNED",
+      "final_dc": "LDC-NY-02",
+      "control": "ACTIVE",
+      "context_assessment": {
+        "target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "avoid_split": false,
+        "met": false,
+        "forecast_only": true
+      }
+    },
+    {
+      "order": "ORD-0045",
+      "event": "EVT-0045",
+      "input": {
+        "Order_ID": "ORD-0045",
+        "Event_ID": "EVT-0045",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1005",
+        "Order_Qty": 2,
+        "Local_Qty": 1,
+        "Validation_Time": "2026-10-01 15:25:00",
+        "Local_Last_Update": "2026-10-01 15:13:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "Repeat customer requested dependable delivery rather than a fastest-possible option; no binding service exception recorded.",
+          "NY picking utilization is elevated and dispatch delays have been reported; no independently verified incident duration.",
+          "NJ restock estimated in ~1.2 days, with uncertain downstream processing."
+        ]
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1005",
+          "available": 8,
+          "after": 6,
+          "projected_after": 6,
+          "age": 9,
+          "status": "Fulfillable",
+          "capacity": 89,
+          "expected": 4.65,
+          "p90": 5.75,
+          "cost": 18,
+          "workload": 11,
+          "confidence": "MEDIUM",
+          "cover": 2.625,
+          "demand": 2.2857142857142856,
+          "eta": null,
+          "disruption": 0
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1005",
+          "available": 14,
+          "after": 12,
+          "projected_after": 12,
+          "age": 8,
+          "status": "Fulfillable",
+          "capacity": 62,
+          "expected": 5,
+          "p90": 5.5,
+          "cost": 9,
+          "workload": 7,
+          "confidence": "MEDIUM",
+          "cover": 9.3333,
+          "demand": 1.2857142857142858,
+          "eta": null,
+          "disruption": 0
+        },
+        {
+          "id": "WAIT:LDC-NJ-01",
+          "dc": "LDC-NJ-01",
+          "mode": "WAIT",
+          "sku": "SKU-1005",
+          "available": 1,
+          "after": -1,
+          "projected_after": 7,
+          "age": 12,
+          "status": "Fulfillable",
+          "capacity": 75,
+          "expected": 5.55,
+          "p90": 6.6,
+          "cost": 2,
+          "workload": 3,
+          "confidence": "LOW",
+          "cover": 4.4545,
+          "demand": 1.5714285714285714,
+          "eta": 1.2,
+          "disruption": 0
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1005",
+          "available": 14,
+          "after": 12,
+          "projected_after": 12,
+          "age": 8,
+          "status": "Fulfillable",
+          "capacity": 62,
+          "expected": 5,
+          "p90": 5.5,
+          "cost": 9,
+          "workload": 7,
+          "confidence": "MEDIUM",
+          "cover": 9.3333,
+          "demand": 1.2857142857142858,
+          "eta": null,
+          "disruption": 0
+        },
+        "source": "ALGORITHM",
+        "reason": "Deterministic ranking",
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": false,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": false,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": [
+          "sla_p90"
+        ]
+      },
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "ORD-0018",
+      "event": "EVT-0018",
+      "input": {
+        "Order_ID": "ORD-0018",
+        "Event_ID": "EVT-0018",
+        "Assigned_Local_DC": "LDC-NY-02",
+        "SKU": "SKU-1002",
+        "Order_Qty": 3,
+        "Local_Qty": null,
+        "Validation_Time": "2026-10-01 13:40:00",
+        "Local_Last_Update": null,
+        "Freshness_Minutes": null,
+        "Inventory_Status": null,
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "N",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Missing local record",
+        "Test_Ready": "Y"
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": false,
+          "mapping": true,
+          "quantity": false,
+          "freshness": false,
+          "status": false,
+          "duplicate": true
+        },
+        "failed": [
+          "record",
+          "quantity",
+          "freshness",
+          "status"
+        ],
+        "route": "HUMAN",
+        "age": null
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route",
+        "fixture": "demo_17_v013"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "ORD-0090",
+      "event": "EVT-0090",
+      "input": {
+        "Order_ID": "ORD-0090",
+        "Event_ID": "EVT-0090",
+        "Assigned_Local_DC": "LDC-NY-02",
+        "SKU": "SKU-1002",
+        "Order_Qty": 1,
+        "Local_Qty": 4,
+        "Validation_Time": "2026-10-01 17:40:00",
+        "Local_Last_Update": "2026-10-01 17:35:00",
+        "Freshness_Minutes": 5,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "N",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "SKU/DC mapping mismatch",
+        "Test_Ready": "Y"
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": false,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "mapping"
+        ],
+        "route": "HUMAN",
+        "age": 5.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route",
+        "fixture": "demo_17_v013"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "ORD-0115",
+      "event": "EVT-0114",
+      "input": {
+        "Order_ID": "ORD-0115",
+        "Event_ID": "EVT-0114",
+        "Assigned_Local_DC": "LDC-PA-03",
+        "SKU": "SKU-1003",
+        "Order_Qty": 2,
+        "Local_Qty": 4,
+        "Validation_Time": "2026-10-01 18:55:00",
+        "Local_Last_Update": "2026-10-01 18:37:00",
+        "Freshness_Minutes": 18,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "N",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Duplicate event",
+        "Test_Ready": "Y"
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": false
+        },
+        "failed": [
+          "duplicate"
+        ],
+        "route": "HUMAN",
+        "age": 18.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route",
+        "fixture": "demo_17_v013"
+      },
+      "governance": null,
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "ORD-0065",
+      "event": "EVT-0065",
+      "input": {
+        "Order_ID": "ORD-0065",
+        "Event_ID": "EVT-0065",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1001",
+        "Order_Qty": 2,
+        "Local_Qty": 5,
+        "Validation_Time": "2026-10-01 16:25:00",
+        "Local_Last_Update": "2026-10-01 16:00:00",
+        "Freshness_Minutes": 25,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "PASS",
+        "Expected_Exception_Type": null,
+        "Test_Ready": "Y"
+      },
+      "rpa": {
+        "result": "PASS",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": true,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [],
+        "route": "CONFIRM",
+        "age": 25.0
+      },
+      "candidates": [],
+      "decision": {
+        "selected": null,
+        "source": "NOT_CALLED",
+        "reason": "RPA route",
+        "fixture": "demo_17_v013"
+      },
+      "governance": null,
+      "action": "CONFIRMED",
+      "final_dc": "LDC-NJ-01",
+      "control": "ACTIVE",
+      "context_assessment": null
+    },
+    {
+      "order": "CTX-01",
+      "event": "EVT-CTX-01",
+      "input": {
+        "Order_ID": "CTX-01",
+        "Event_ID": "EVT-CTX-01",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Local_Qty": 0,
+        "Validation_Time": "2026-10-01 11:55:00",
+        "Local_Last_Update": "2026-10-01 11:43:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "R1-1: Customer support: I need the blazer for my sister\u2019s engagement dinner four days from now. Delivery before then would be great, but it is not a contractual requirement.",
+          "R1-2: Operations supervisor: accommodate this preference if P90 is no more than four days and incremental fulfillment cost does not exceed 20%."
+        ],
+        "Demo_Soft_Target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "Demo_Scenario": "Customer support conversation",
+        "Demo_Synthetic": true
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 4.4,
+          "expected": 3.8,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.8,
+          "expected": 3.2,
+          "cost": 17,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 4.4,
+          "expected": 3.8,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        "source": "ALGORITHM",
+        "reason": "Numeric ranking of initial ERP candidates; independent authorization checks authoritative records.",
+        "trace": [],
+        "context": {
+          "deadline": null,
+          "max_cost": null,
+          "avoid_split": false
+        },
+        "evidence_ids": [],
+        "lookups": [],
+        "initial_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 4.4,
+            "expected": 3.8,
+            "cost": 8,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.8,
+            "expected": 3.2,
+            "cost": 17,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "planning_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 4.4,
+            "expected": 3.8,
+            "cost": 8,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.8,
+            "expected": 3.2,
+            "cost": 17,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "proposed_snapshot": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 4.4,
+          "expected": 3.8,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0
+        },
+        "manual_reference": {
+          "context": {
+            "deadline": 4,
+            "max_cost": 20,
+            "avoid_split": false
+          },
+          "lookups": [],
+          "final_dc": "LDC-CT-04",
+          "action": "WOULD_REASSIGN"
+        },
+        "context_match": null,
+        "required_lookups_complete": null,
+        "synthetic": true,
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": true,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": true,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": []
+      },
+      "action": "REASSIGNED",
+      "final_dc": "LDC-NY-02",
+      "control": "ACTIVE",
+      "context_assessment": {
+        "target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "avoid_split": false,
+        "met": false,
+        "forecast_only": true
+      }
+    },
+    {
+      "order": "CTX-02",
+      "event": "EVT-CTX-02",
+      "input": {
+        "Order_ID": "CTX-02",
+        "Event_ID": "EVT-CTX-02",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Local_Qty": 0,
+        "Validation_Time": "2026-10-01 11:55:00",
+        "Local_Last_Update": "2026-10-01 11:43:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "R2-1: Warehouse incident ticket W-17: Zone A conveyor outage; hanging-garment packing capacity reduced for eight hours at NY-02. This order contains a hanging garment. Confirm scope with warehouse operations."
+        ],
+        "Demo_Soft_Target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "Demo_Scenario": "Warehouse incident report",
+        "Demo_Synthetic": true
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 96,
+          "p90": 3.0,
+          "expected": 2.4,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 4.0,
+          "expected": 3.4,
+          "cost": 14,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 96,
+          "p90": 3.0,
+          "expected": 2.4,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        "source": "ALGORITHM",
+        "reason": "Numeric ranking of initial ERP candidates; independent authorization checks authoritative records.",
+        "trace": [],
+        "context": {
+          "deadline": null,
+          "max_cost": null,
+          "avoid_split": false
+        },
+        "evidence_ids": [],
+        "lookups": [],
+        "initial_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.0,
+            "expected": 2.4,
+            "cost": 7,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 4.0,
+            "expected": 3.4,
+            "cost": 14,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "planning_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.0,
+            "expected": 2.4,
+            "cost": 7,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 4.0,
+            "expected": 3.4,
+            "cost": 14,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "proposed_snapshot": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.0,
+          "expected": 2.4,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0
+        },
+        "manual_reference": {
+          "context": {
+            "deadline": null,
+            "max_cost": null,
+            "avoid_split": false
+          },
+          "lookups": [
+            "warehouse"
+          ],
+          "final_dc": "LDC-CT-04",
+          "action": "WOULD_REASSIGN"
+        },
+        "context_match": null,
+        "required_lookups_complete": null,
+        "synthetic": true,
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": false,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": false,
+          "sla_p90": true,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": [
+          "capacity"
+        ]
+      },
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": {
+        "target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "avoid_split": false,
+        "met": false,
+        "forecast_only": true
+      }
+    },
+    {
+      "order": "CTX-03",
+      "event": "EVT-CTX-03",
+      "input": {
+        "Order_ID": "CTX-03",
+        "Event_ID": "EVT-CTX-03",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Local_Qty": 0,
+        "Validation_Time": "2026-10-01 11:55:00",
+        "Local_Last_Update": "2026-10-01 11:43:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "R3-1: Carrier bulletin C-22: non-priority Mid-Atlantic lane to ZIP 22xxx may be delayed 24\u201348 hours. NY-02 uses that lane for this shipment. Verify with dispatch."
+        ],
+        "Demo_Soft_Target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "Demo_Scenario": "Carrier notification",
+        "Demo_Synthetic": true
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 5.4,
+          "expected": 2.4,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 4.0,
+          "expected": 3.4,
+          "cost": 13,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 5.4,
+          "expected": 2.4,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        "source": "ALGORITHM",
+        "reason": "Numeric ranking of initial ERP candidates; independent authorization checks authoritative records.",
+        "trace": [],
+        "context": {
+          "deadline": null,
+          "max_cost": null,
+          "avoid_split": false
+        },
+        "evidence_ids": [],
+        "lookups": [],
+        "initial_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.0,
+            "expected": 2.4,
+            "cost": 8,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 4.0,
+            "expected": 3.4,
+            "cost": 13,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "planning_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.0,
+            "expected": 2.4,
+            "cost": 8,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 4.0,
+            "expected": 3.4,
+            "cost": 13,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "proposed_snapshot": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.0,
+          "expected": 2.4,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0
+        },
+        "manual_reference": {
+          "context": {
+            "deadline": null,
+            "max_cost": null,
+            "avoid_split": false
+          },
+          "lookups": [
+            "carrier"
+          ],
+          "final_dc": "LDC-CT-04",
+          "action": "WOULD_REASSIGN"
+        },
+        "context_match": null,
+        "required_lookups_complete": null,
+        "synthetic": true,
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": false,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": false,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": [
+          "sla_p90"
+        ]
+      },
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": {
+        "target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "avoid_split": false,
+        "met": false,
+        "forecast_only": true
+      }
+    },
+    {
+      "order": "CTX-04",
+      "event": "EVT-CTX-04",
+      "input": {
+        "Order_ID": "CTX-04",
+        "Event_ID": "EVT-CTX-04",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Local_Qty": 0,
+        "Validation_Time": "2026-10-01 11:55:00",
+        "Local_Last_Update": "2026-10-01 11:43:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "R4-1: ERP displays 12 units at NY-02. Cycle-count supervisor says the shelf may be empty; recount is in progress. A reservation message says units are reserved but not confirmed. Verify inventory before promising the order."
+        ],
+        "Demo_Soft_Target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "Demo_Scenario": "Conflicting operational reports",
+        "Demo_Synthetic": true
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": null,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.2,
+          "expected": 2.6,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0,
+          "after": null,
+          "demand": 1.8,
+          "projected_after": null
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": null,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.2,
+          "expected": 2.6,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0,
+          "after": null,
+          "demand": 1.8,
+          "projected_after": null
+        },
+        "source": "ALGORITHM",
+        "reason": "Numeric ranking of initial ERP candidates; independent authorization checks authoritative records.",
+        "trace": [],
+        "context": {
+          "deadline": null,
+          "max_cost": null,
+          "avoid_split": false
+        },
+        "evidence_ids": [],
+        "lookups": [],
+        "initial_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.2,
+            "expected": 2.6,
+            "cost": 8,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "planning_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.2,
+            "expected": 2.6,
+            "cost": 8,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "proposed_snapshot": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.2,
+          "expected": 2.6,
+          "cost": 8,
+          "cover": 5,
+          "disruption": 0
+        },
+        "manual_reference": {
+          "context": {
+            "deadline": null,
+            "max_cost": null,
+            "avoid_split": false
+          },
+          "lookups": [
+            "inventory"
+          ],
+          "final_dc": null,
+          "action": "HUMAN_REVIEW"
+        },
+        "context_match": null,
+        "required_lookups_complete": null,
+        "synthetic": true,
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": false,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": false,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": true,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": [
+          "stock"
+        ]
+      },
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": {
+        "target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "avoid_split": false,
+        "met": false,
+        "forecast_only": true
+      }
+    },
+    {
+      "order": "CTX-05",
+      "event": "EVT-CTX-05",
+      "input": {
+        "Order_ID": "CTX-05",
+        "Event_ID": "EVT-CTX-05",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Local_Qty": 0,
+        "Validation_Time": "2026-10-01 11:55:00",
+        "Local_Last_Update": "2026-10-01 11:43:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "R5-1: Customer support: please keep the package together if possible. Packaging feasibility is not in the order feed; check warehouse packaging before selecting a node."
+        ],
+        "Demo_Soft_Target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "Demo_Scenario": "Incomplete information",
+        "Demo_Synthetic": true,
+        "Demo_Avoid_Split": true
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.1,
+          "expected": 2.5,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0,
+          "split": true,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.9,
+          "expected": 3.3,
+          "cost": 13,
+          "cover": 5,
+          "disruption": 0,
+          "split": false,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.1,
+          "expected": 2.5,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0,
+          "split": true,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        "source": "ALGORITHM",
+        "reason": "Numeric ranking of initial ERP candidates; independent authorization checks authoritative records.",
+        "trace": [],
+        "context": {
+          "deadline": null,
+          "max_cost": null,
+          "avoid_split": false
+        },
+        "evidence_ids": [],
+        "lookups": [],
+        "initial_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.1,
+            "expected": 2.5,
+            "cost": 7,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.9,
+            "expected": 3.3,
+            "cost": 13,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "planning_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.1,
+            "expected": 2.5,
+            "cost": 7,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.9,
+            "expected": 3.3,
+            "cost": 13,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "proposed_snapshot": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.1,
+          "expected": 2.5,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0
+        },
+        "manual_reference": {
+          "context": {
+            "deadline": null,
+            "max_cost": null,
+            "avoid_split": true
+          },
+          "lookups": [
+            "packaging"
+          ],
+          "final_dc": "LDC-CT-04",
+          "action": "WOULD_REASSIGN"
+        },
+        "context_match": null,
+        "required_lookups_complete": null,
+        "synthetic": true,
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": true,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": true,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": []
+      },
+      "action": "REASSIGNED",
+      "final_dc": "LDC-NY-02",
+      "control": "ACTIVE",
+      "context_assessment": {
+        "target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "avoid_split": true,
+        "met": false,
+        "forecast_only": true
+      }
+    },
+    {
+      "order": "CTX-06",
+      "event": "EVT-CTX-06",
+      "input": {
+        "Order_ID": "CTX-06",
+        "Event_ID": "EVT-CTX-06",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Local_Qty": 0,
+        "Validation_Time": "2026-10-01 11:55:00",
+        "Local_Last_Update": "2026-10-01 11:43:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "R6-1: Customer prefers delivery within four days; supervisor permits up to 15% incremental fulfillment cost. NY-02 has a labor shortage; CT-04 has a disrupted carrier lane. The order contains a high-value item, so check approval status for alternative sites before recommending execution."
+        ],
+        "Demo_Soft_Target": {
+          "p90_days": 4,
+          "max_cost_percent": 15
+        },
+        "Demo_Scenario": "Combined operational exceptions",
+        "Demo_Synthetic": true
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 94,
+          "p90": 3.2,
+          "expected": 2.6,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0,
+          "extra_approval": false,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 5.3,
+          "expected": 2.8,
+          "cost": 10,
+          "cover": 5,
+          "disruption": 0,
+          "extra_approval": false,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        {
+          "id": "REASSIGN:LDC-PA-03",
+          "dc": "LDC-PA-03",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.9,
+          "expected": 3.3,
+          "cost": 14,
+          "cover": 5,
+          "disruption": 0,
+          "extra_approval": true,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 94,
+          "p90": 3.2,
+          "expected": 2.6,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0,
+          "extra_approval": false,
+          "after": 9,
+          "demand": 1.8,
+          "projected_after": 9
+        },
+        "source": "ALGORITHM",
+        "reason": "Numeric ranking of initial ERP candidates; independent authorization checks authoritative records.",
+        "trace": [],
+        "context": {
+          "deadline": null,
+          "max_cost": null,
+          "avoid_split": false
+        },
+        "evidence_ids": [],
+        "lookups": [],
+        "initial_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.2,
+            "expected": 2.6,
+            "cost": 7,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.4,
+            "expected": 2.8,
+            "cost": 10,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-PA-03",
+            "dc": "LDC-PA-03",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.9,
+            "expected": 3.3,
+            "cost": 14,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "planning_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.2,
+            "expected": 2.6,
+            "cost": 7,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.4,
+            "expected": 2.8,
+            "cost": 10,
+            "cover": 5,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-PA-03",
+            "dc": "LDC-PA-03",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 65,
+            "p90": 3.9,
+            "expected": 3.3,
+            "cost": 14,
+            "cover": 5,
+            "disruption": 0
+          }
+        ],
+        "proposed_snapshot": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 65,
+          "p90": 3.2,
+          "expected": 2.6,
+          "cost": 7,
+          "cover": 5,
+          "disruption": 0
+        },
+        "manual_reference": {
+          "context": {
+            "deadline": 4,
+            "max_cost": 15,
+            "avoid_split": false
+          },
+          "lookups": [
+            "warehouse",
+            "carrier",
+            "authorization"
+          ],
+          "final_dc": "LDC-PA-03",
+          "action": "WOULD_REASSIGN"
+        },
+        "context_match": null,
+        "required_lookups_complete": null,
+        "synthetic": true,
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": false,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": false,
+          "sla_p90": true,
+          "no_verified_disruption": true,
+          "control": true,
+          "extra_approval": false
+        },
+        "failed": [
+          "capacity",
+          "extra_approval"
+        ]
+      },
+      "action": "HUMAN_REVIEW",
+      "final_dc": null,
+      "control": "ACTIVE",
+      "context_assessment": {
+        "target": {
+          "p90_days": 4,
+          "max_cost_percent": 15
+        },
+        "avoid_split": false,
+        "met": false,
+        "forecast_only": true
+      }
+    },
+    {
+      "order": "CTX-07",
+      "event": "EVT-CTX-07",
+      "input": {
+        "Order_ID": "CTX-07",
+        "Event_ID": "EVT-CTX-07",
+        "Assigned_Local_DC": "LDC-NJ-01",
+        "SKU": "SKU-1003",
+        "Order_Qty": 3,
+        "Local_Qty": 0,
+        "Validation_Time": "2026-10-01 11:55:00",
+        "Local_Last_Update": "2026-10-01 11:43:00",
+        "Freshness_Minutes": 12,
+        "Inventory_Status": "Fulfillable",
+        "SKU_Map_OK": "Y",
+        "Record_Exists": "Y",
+        "Duplicate_Event_OK": "Y",
+        "Expected_Result": "EXCEPTION",
+        "Expected_Exception_Type": "Insufficient local stock",
+        "Test_Ready": "Y",
+        "Demo_Context": [
+          "R7-1: Customer support: customer prefers delivery in four days. Operations authorizes up to 20% incremental fulfillment cost for this preference. Explain the trade-off against the cheaper alternative and cite the reports."
+        ],
+        "Demo_Soft_Target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "Demo_Scenario": "Evidence-linked decision audit",
+        "Demo_Synthetic": true
+      },
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 85,
+          "p90": 4.4,
+          "expected": 3.8,
+          "cost": 10,
+          "cover": 2,
+          "disruption": 0,
+          "after": 9,
+          "demand": 4.5,
+          "projected_after": 9
+        },
+        {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 55,
+          "p90": 3.8,
+          "expected": 3.2,
+          "cost": 17,
+          "cover": 12,
+          "disruption": 0,
+          "after": 9,
+          "demand": 0.75,
+          "projected_after": 9
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 55,
+          "p90": 3.8,
+          "expected": 3.2,
+          "cost": 17,
+          "cover": 12,
+          "disruption": 0,
+          "after": 9,
+          "demand": 0.75,
+          "projected_after": 9
+        },
+        "source": "ALGORITHM",
+        "reason": "Numeric ranking of initial ERP candidates; independent authorization checks authoritative records.",
+        "trace": [],
+        "context": {
+          "deadline": null,
+          "max_cost": null,
+          "avoid_split": false
+        },
+        "evidence_ids": [],
+        "lookups": [],
+        "initial_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 85,
+            "p90": 4.4,
+            "expected": 3.8,
+            "cost": 10,
+            "cover": 2,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 55,
+            "p90": 3.8,
+            "expected": 3.2,
+            "cost": 17,
+            "cover": 12,
+            "disruption": 0
+          }
+        ],
+        "planning_candidates": [
+          {
+            "id": "REASSIGN:LDC-NY-02",
+            "dc": "LDC-NY-02",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 85,
+            "p90": 4.4,
+            "expected": 3.8,
+            "cost": 10,
+            "cover": 2,
+            "disruption": 0
+          },
+          {
+            "id": "REASSIGN:LDC-CT-04",
+            "dc": "LDC-CT-04",
+            "mode": "REASSIGN",
+            "sku": "SKU-1003",
+            "available": 12,
+            "age": 10,
+            "status": "Fulfillable",
+            "capacity": 55,
+            "p90": 3.8,
+            "expected": 3.2,
+            "cost": 17,
+            "cover": 12,
+            "disruption": 0
+          }
+        ],
+        "proposed_snapshot": {
+          "id": "REASSIGN:LDC-CT-04",
+          "dc": "LDC-CT-04",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 12,
+          "age": 10,
+          "status": "Fulfillable",
+          "capacity": 55,
+          "p90": 3.8,
+          "expected": 3.2,
+          "cost": 17,
+          "cover": 12,
+          "disruption": 0
+        },
+        "manual_reference": {
+          "context": {
+            "deadline": 4,
+            "max_cost": 20,
+            "avoid_split": false
+          },
+          "lookups": [],
+          "final_dc": "LDC-CT-04",
+          "action": "WOULD_REASSIGN"
+        },
+        "context_match": null,
+        "required_lookups_complete": null,
+        "synthetic": true,
+        "fixture": "demo_17_v013"
+      },
+      "governance": {
+        "approved": true,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": true,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": []
+      },
+      "action": "REASSIGNED",
+      "final_dc": "LDC-CT-04",
+      "control": "ACTIVE",
+      "context_assessment": {
+        "target": {
+          "p90_days": 4,
+          "max_cost_percent": 20
+        },
+        "avoid_split": false,
+        "met": true,
+        "forecast_only": true
+      }
+    }
+  ],
+  "status": "DONE",
+  "value": {
+    "run": "b2a59cb4eede493697eac435a4dd9eec",
+    "fixture": "demo_17_v013",
+    "status": "DONE",
+    "n": 17,
+    "shortages": 9,
+    "confirmed": 3,
+    "reassigned": 4,
+    "escalated": 10,
+    "blocked": 5,
+    "infeasible_proposals": 5,
+    "context_met": 1,
+    "api_errors": 0,
+    "api_skipped": 0,
+    "evidence_hash": "3c2f4cd06a5e282d00909e3d61ee3bd056533d139238923c0970f0813a98553e",
+    "controls": [
+      "ACTIVE"
+    ],
+    "modeled": {
+      "late": 0,
+      "completed": 4,
+      "stockout": 0,
+      "reassigned": 4,
+      "override": 5,
+      "reviewed": 9,
+      "sla_rate": 0.0,
+      "stockout_rate": 0.0,
+      "override_rate": 0.5555555555555556,
+      "late_or_unfulfilled": 5,
+      "n": 9,
+      "late_or_unfulfilled_rate": 0.5555555555555556
+    }
+  }
+}

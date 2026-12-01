@@ -1,0 +1,93 @@
+{
+  "run": "ecb86f4a718b417cb71d157075df7a8c",
+  "strategy": "adaptive",
+  "fixture": "positive",
+  "orders": [
+    {
+      "order": "FIXTURE-SAFE",
+      "event": "FIXTURE-EVENT",
+      "rpa": {
+        "result": "EXCEPTION",
+        "checks": {
+          "record": true,
+          "mapping": true,
+          "quantity": false,
+          "freshness": true,
+          "status": true,
+          "duplicate": true
+        },
+        "failed": [
+          "quantity"
+        ],
+        "route": "AGENT",
+        "age": 12.0
+      },
+      "candidates": [
+        {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 14,
+          "after": 13,
+          "projected_after": 13,
+          "age": 11,
+          "status": "Fulfillable",
+          "capacity": 64,
+          "expected": 3,
+          "p90": 4,
+          "cost": 10,
+          "workload": 6,
+          "confidence": "MEDIUM",
+          "cover": 5.6875,
+          "demand": 2.2857142857142856,
+          "eta": null,
+          "disruption": 0
+        }
+      ],
+      "decision": {
+        "selected": {
+          "id": "REASSIGN:LDC-NY-02",
+          "dc": "LDC-NY-02",
+          "mode": "REASSIGN",
+          "sku": "SKU-1003",
+          "available": 14,
+          "after": 13,
+          "projected_after": 13,
+          "age": 11,
+          "status": "Fulfillable",
+          "capacity": 64,
+          "expected": 3,
+          "p90": 4,
+          "cost": 10,
+          "workload": 6,
+          "confidence": "MEDIUM",
+          "cover": 5.6875,
+          "demand": 2.2857142857142856,
+          "eta": null,
+          "disruption": 0
+        },
+        "source": "ALGORITHM",
+        "reason": "Deterministic ranking"
+      },
+      "governance": {
+        "approved": true,
+        "checks": {
+          "candidate": true,
+          "immediate_reassign": true,
+          "stock": true,
+          "freshness": true,
+          "status": true,
+          "capacity": true,
+          "sla_p90": true,
+          "no_verified_disruption": true,
+          "control": true
+        },
+        "failed": []
+      },
+      "action": "REASSIGNED",
+      "final_dc": "LDC-NY-02",
+      "control": "ACTIVE"
+    }
+  ]
+}

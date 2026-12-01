@@ -1,0 +1,1 @@
+Chromium launched, but localhost navigation was blocked: net::ERR_BLOCKED_BY_ADMINISTRATOR. End-to-end browser verification pending. No live Gemini calls made.

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: inditex-fulfillment-control-tower
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DEMO_TOKEN
+        generateValue: true
+      - key: GEMINI_FREE_TIER_CONFIRMED
+        value: 'no'
+      - key: GEMINI_SEARCH_FREE_CONFIRMED
+        value: 'no'
+      - key: DATABASE_URL
+        sync: false

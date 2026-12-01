@@ -1,0 +1,1 @@
+Chromium browser launched, but navigation was blocked by the environment (ERR_BLOCKED_BY_ADMINISTRATOR). No browser interaction or live Gemini call verified. Fixture-rendering checks, mocked API and FastAPI endpoint tests passed.

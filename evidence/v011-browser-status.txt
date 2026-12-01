@@ -1,0 +1,1 @@
+Chromium localhost navigation blocked by environment administrator. Browser end-to-end verification pending. Backend and JS logic checks passed. No live Gemini calls made.

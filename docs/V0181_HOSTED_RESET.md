@@ -1,0 +1,5 @@
+# v0.18.1 — hosted sandbox reset
+
+Authenticated PostgreSQL reset is enabled when DEMO_TOKEN is configured. The existing default local SQLite reset remains unchanged. Reset requires explicit confirmation and no active mutation in the single-process application. A snapshot of the existing demo tables, control state and API counters is stored in reset_archives_v0181 in the same transaction as clearing the demo tables and restoring ACTIVE. API counters, configuration and older archives remain intact. The authenticated GET /api/reset-archive/{archive_id} retrieves the saved snapshot. Keep the returned backup identifier and export important evidence before resetting; archives live in the same database and are lost if that database expires or is deleted. Use one application process/instance; the mutation guard is process-local. No other workflow or policy changes.
+
+Validation: 115 Python tests passed (112 existing + 3 new), JavaScript syntax and UI checks passed. Hosted routing and transactional rollback tested with SQLite as a SQLAlchemy stand-in; actual PostgreSQL and Render acceptance still required.

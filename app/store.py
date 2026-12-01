@@ -25,6 +25,26 @@ experiments=Table('experiments',m,Column('id',String,primary_key=True),Column('p
 api_budget=Table('api_budget',m,Column('day',String,primary_key=True),Column('requests',Integer,nullable=False))
 study_cases=Table('study_cases',m,Column('version',String,primary_key=True),Column('model',String,primary_key=True),Column('seed',Integer,primary_key=True),Column('case_index',Integer,primary_key=True),Column('payload',Text))
 reflection=Table('reflection_v018',m,Column('run',String,primary_key=True),Column('order_id',String,primary_key=True),Column('ts',String),Column('payload',Text))
+reset_archives=Table('reset_archives_v0181',m,Column('id',String,primary_key=True),Column('ts',String,nullable=False),Column('payload',Text,nullable=False))
+
+def reset_hosted_database():
+    # Single-process sandbox; caller holds the operation lock. Archive and delete
+    # in one transaction. API counters and previous archives are never cleared.
+    tables=(transactions,results,stock,reviews,audit,runs,experiments,study_cases,reflection)
+    archive_id=uid()
+    with db.begin() as c:
+        locked(c)
+        snapshot={t.name:[dict(row) for row in c.execute(select(t)).mappings()] for t in (*tables,control,api_budget)}
+        c.execute(insert(reset_archives).values(id=archive_id,ts=now(),payload=dump(snapshot)))
+        for t in tables:c.execute(delete(t))
+        c.execute(update(control).where(control.c.id==1).values(state='ACTIVE'))
+    return archive_id
+
+def get_reset_archive(archive_id):
+    with db.connect() as c:
+        row=c.execute(select(reset_archives).where(reset_archives.c.id==archive_id)).mappings().first()
+        return {'id':row['id'],'created':row['ts'],'snapshot':json.loads(row['payload'])} if row else None
+
 def now():return datetime.now(timezone.utc).isoformat()
 def uid():return uuid.uuid4().hex
 def dump(x):return json.dumps(x,allow_nan=False)

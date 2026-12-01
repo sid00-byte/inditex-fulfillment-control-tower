@@ -35,6 +35,8 @@ def guarded(fn):
     return wrapped
 
 def reset_available():
+    if store.db.url.get_backend_name()=='postgresql':
+        return bool(os.getenv('DEMO_TOKEN'))
     return (not os.getenv('RENDER') and store.db.url.get_backend_name()=='sqlite'
             and bool(store.db.url.database) and Path(store.db.url.database).resolve()==LOCAL_DB.resolve())
 
@@ -146,14 +148,24 @@ def run_study(r:Study):
 class ResetRequest(BaseModel):confirmation:Literal['RESET']
 @app.post('/api/reset',dependencies=[Depends(access)])
 def reset_database(r:ResetRequest):
-    if not reset_available():raise HTTPException(403,'Reset is available only for the default local sandbox database')
+    if not reset_available():raise HTTPException(403,'Reset requires the default local sandbox or an authenticated PostgreSQL sandbox')
     with _operation_lock:
         if _active_operations:raise HTTPException(409,'A workflow, comparison, or control operation is running. Finish it before resetting.')
         try:
+            if store.db.url.get_backend_name()=='postgresql':
+                archive_id=store.reset_hosted_database()
+                return {'status':'reset','backup':archive_id,'control':'ACTIVE'}
             backup=reset_local_database(LOCAL_DB)
         except Exception as e:
-            raise HTTPException(500,'Reset failed. Check local database permissions and available disk space.') from e
+            raise HTTPException(500,'Reset failed. Existing records were not intentionally cleared; check database connectivity, permissions and storage.') from e
         return {'status':'reset','backup':backup.name if backup else None,'control':'ACTIVE'}
+
+@app.get('/api/reset-archive/{archive_id}',dependencies=[Depends(access)])
+def reset_archive(archive_id:str):
+    if not os.getenv('DEMO_TOKEN'):raise HTTPException(403,'Archive access requires an operator token')
+    result=store.get_reset_archive(archive_id)
+    if result is None:raise HTTPException(404,'Archive not found')
+    return result
 
 # Additional contextual study is read-only and separate from the original lab cohort.
 from . import context_challenge as contextual
